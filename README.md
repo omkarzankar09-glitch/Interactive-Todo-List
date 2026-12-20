@@ -1,31 +1,45 @@
-# TaskFlow – Interactive To-Do List
+# 🚀 TaskFlow – Interactive To-Do List
 
-A responsive task manager built with HTML5, CSS3 and vanilla JavaScript.
+A modern, responsive task management web application built using HTML, CSS, and JavaScript.
 
-## Features
-- Add tasks using the Add Task button or Enter key
-- Mark tasks as completed / active
-- Delete individual tasks
-- Filter All, Active and Completed tasks
-- Clear all completed tasks
-- Automatically save tasks in browser LocalStorage
-- Tasks remain after refreshing the page
+## 🌟 Features
 
-## Run locally
-1. Extract the ZIP file.
-2. Open the `Interactive-Todo-List` folder.
-3. Double-click `index.html` to open it in your browser.
+- ➕ Add new tasks
+- ✅ Mark tasks as completed
+- ❌ Delete tasks
+- 🔍 Filter tasks: All, Active, Completed
+- 🧹 Clear completed tasks
+- ⌨️ Add tasks using the Enter key
+- 💾 Save tasks automatically using LocalStorage
+- 📱 Responsive design
 
-No installation or external libraries are required.
+## 🛠️ Technologies Used
 
-## Files
-- `index.html` – page structure
-- `style.css` – responsive design
-- `script.js` – DOM manipulation, event listeners and LocalStorage logic
+- HTML5
+- CSS3
+- JavaScript
+- LocalStorage
 
-## Concepts demonstrated
-- DOM selection and element creation
-- `addEventListener()` for submit, click and change events
-- JavaScript arrays and object state
-- `JSON.stringify()` and `JSON.parse()`
-- `localStorage.setItem()` and `localStorage.getItem()`
+## 🌐 Live Demo
+
+[Click here to use TaskFlow](https://omkarzankar09-glitch.github.io/Interactive-Todo-List/)
+
+## 📂 Project Structure
+
+- `index.html` – Website structure
+- `style.css` – Styling and responsive design
+- `script.js` – Application logic and functionality
+
+## 📚 Key Learnings
+
+- DOM Manipulation
+- JavaScript Event Handling
+- LocalStorage
+- Task State Management
+- Responsive Web Design
+
+## 👨‍💻 Developer
+
+**Omkar Zankar**  
+Computer Engineering Student
+

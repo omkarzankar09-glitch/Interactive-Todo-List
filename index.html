@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple interactive to-do list with LocalStorage.">
+  <title>TaskFlow | To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="brand-mark" aria-hidden="true">✓</div>
+      <div>
+        <p class="eyebrow">YOUR PERSONAL WORKSPACE</p>
+        <h1>TaskFlow</h1>
+      </div>
+    </header>
+
+    <section class="intro">
+      <p class="date" id="today"></p>
+      <h2>Make today count<span>.</span></h2>
+      <p class="subtitle">Small steps, big progress. What needs to get done?</p>
+    </section>
+
+    <form class="task-form" id="taskForm">
+      <label class="sr-only" for="taskInput">Enter a new task</label>
+      <input id="taskInput" type="text" maxlength="120" placeholder="Add a task to your list..." autocomplete="off">
+      <button type="submit" class="add-button">Add task <span aria-hidden="true">＋</span></button>
+    </form>
+    <p class="message" id="message" aria-live="polite"></p>
+
+    <section class="task-panel" aria-label="Task list">
+      <div class="list-heading">
+        <div>
+          <h3>Your tasks</h3>
+          <p id="taskCount">0 tasks</p>
+        </div>
+        <button id="clearCompleted" class="clear-button" type="button">Clear completed</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter tasks">
+        <button class="filter active" data-filter="all" type="button">All</button>
+        <button class="filter" data-filter="active" type="button">Active</button>
+        <button class="filter" data-filter="completed" type="button">Completed</button>
+      </div>
+
+      <ul id="taskList" class="task-list"></ul>
+      <div id="emptyState" class="empty-state">
+        <div class="empty-icon" aria-hidden="true">✦</div>
+        <h4>Nothing on your list yet</h4>
+        <p>Add your first task above and get started.</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span><span class="status-dot"></span> Saved automatically on this device</span>
+      <span>Built with HTML · CSS · JavaScript</span>
+    </footer>
+  </main>
+</body>
+</html>
